@@ -3,10 +3,13 @@
 I'm a web developer living in Yamaguchi, at the western tip of Honshu with the sea on three sides. I work across the full stack, in TypeScript, JavaScript and Java. When the light turns good, I close the laptop and go find a cat.
 
 <table>
-  <tr><td><b>Build</b></td><td>TypeScript, JavaScript, HTML, CSS, Java</td></tr>
-  <tr><td><b>Shoot</b></td><td>Cats first. Also dogs, portraits, landscapes, and film since 2014</td></tr>
-  <tr><td><b>Speak</b></td><td>한국어, 日本語, English</td></tr>
-  <tr><td><b>Pronouns</b></td><td>he/him</td></tr>
+  <tr><td rowspan="4"><b>Build</b></td><td>Languages</td><td>TypeScript, JavaScript, Python, Java, SQL, HTML, CSS</td></tr>
+  <tr><td>Front end</td><td>React, Next.js, Tailwind CSS, Zustand, Framer Motion, Vite</td></tr>
+  <tr><td>Back end</td><td>Node.js, Supabase, PostgreSQL, Flask</td></tr>
+  <tr><td>Tools</td><td>Vitest, Playwright, ESLint, Git</td></tr>
+  <tr><td><b>Shoot</b></td><td colspan="2">Cats first. Also dogs, portraits, landscapes, and film since 2014</td></tr>
+  <tr><td><b>Speak</b></td><td colspan="2">한국어, 日本語, English</td></tr>
+  <tr><td><b>Pronouns</b></td><td colspan="2">he/him</td></tr>
 </table>
 
 ### My palette, borrowed from cats
